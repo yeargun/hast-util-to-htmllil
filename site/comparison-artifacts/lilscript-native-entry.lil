@@ -1,0 +1,2 @@
+import { toHtml as _e0 } from "../../src/index.lil";
+export JsValue _n = JS.array(_e0);
